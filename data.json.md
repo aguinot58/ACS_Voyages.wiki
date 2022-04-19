@@ -1,0 +1,1 @@
+Merci de créer un fichier vide du nom "data.json" dans "www/data_tmp/data.json", pour son bon fonctionnement.
